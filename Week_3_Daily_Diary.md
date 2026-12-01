@@ -2,7 +2,7 @@
 **Period:** 13 July 2026 – 17 July 2026  
 **Focus:** AWS storage, Git/GitHub, Docker and containerization
 
-## Day 10 — 13 July 2026
+## Day 10 
 ### Topics covered and practical work
 - Introduction to Amazon S3 (Simple Storage Service) and its use for scalable cloud storage.
 - Created an S3 bucket and practised uploading, organizing and deleting files and folders.
@@ -15,7 +15,7 @@
 ### Learning outcome
 Gained practical experience with cloud object storage and hosting a basic static website on Amazon S3.
 
-## Day 11 — 14 July 2026
+## Day 11 
 ### Topics covered and practical work
 - Introduction to Git as a Distributed Version Control System (DVCS).
 - Difference between Git and GitHub.
@@ -28,7 +28,7 @@ Gained practical experience with cloud object storage and hosting a basic static
 ### Learning outcome
 Improved practical skills in source-code management, version control, collaboration and repository workflows using Git and GitHub.
 
-## Day 12 — 15 July 2026
+## Day 12 
 ### Topics covered and practical work
 - Introduction to GitHub Desktop and repository management through a graphical interface.
 - Practice with Git Pull and repository synchronization.
@@ -39,7 +39,7 @@ Improved practical skills in source-code management, version control, collaborat
 ### Learning outcome
 Developed an introductory understanding of Docker and strengthened knowledge of graphical Git workflows.
 
-## Day 13 — 16 July 2026
+## Day 13 
 ### Topics covered and practical work
 - Fundamentals of Docker and containerization.
 - Pulled and ran the `hello-world` image from Docker Hub.
@@ -50,7 +50,7 @@ Developed an introductory understanding of Docker and strengthened knowledge of 
 ### Learning outcome
 Gained hands-on exposure to Docker images, containers and the basic tools used to run containerized applications.
 
-## Day 14 — 17 July 2026
+## Day 14 
 -Revision of AWS S3 and static website hosting.
 -Recap of Git, GitHub and version control.
 -Revision of Docker images, containers and WSL2.
