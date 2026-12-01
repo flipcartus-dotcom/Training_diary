@@ -2,7 +2,7 @@
 **Period:** 30 June 2026 – 3 July 2026  
 **Focus:** Introduction to cloud computing, DevOps, Linux and web-server fundamentals
 
-## Day 1 — 30 June 2026
+## Day 1 
 ### Topics covered
 - Introduction to cloud computing and its basic concepts.
 - Overview of major cloud platforms: Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP) and IBM Cloud.
@@ -14,7 +14,7 @@
 ### Learning outcome
 Developed an introductory understanding of cloud computing, common cloud providers, collaboration tools and the role of DevOps in software delivery.
 
-## Day 2 — 1 July 2026
+## Day 2 
 ### Topics covered
 - Introduction to Linux and the role of an operating system.
 - Linux file-system structure and important directories such as `/`, `/home`, `/etc` and `/usr`.
@@ -27,7 +27,7 @@ Developed an introductory understanding of cloud computing, common cloud provide
 ### Learning outcome
 Gained practical familiarity with Linux navigation, file management, user accounts, permissions and basic virtual-machine networking.
 
-## Day 3 — 2 July 2026
+## Day 3 
 ### Topics covered
 - Purpose and practical use of the `chmod` command.
 - Use of `chown` to change ownership of files and directories.
@@ -40,7 +40,7 @@ Gained practical familiarity with Linux navigation, file management, user accoun
 ### Learning outcome
 Improved understanding of Linux ownership and permissions and how server-side file settings affect website accessibility.
 
-## Day 4 — 3 July 2026
+## Day 4 
 ### Topics covered
 - How domain names, name servers and web servers work together to make websites accessible.
 - Difference between HTTP and HTTPS.
