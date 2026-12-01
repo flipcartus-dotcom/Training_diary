@@ -2,7 +2,7 @@
 **Period:** 6 July 2026 – 10 July 2026  
 **Focus:** Web servers, databases, cloud fundamentals and practical AWS deployment
 
-## Day 5 — 6 July 2026
+## Day 5 
 ### Topics covered
 - Difference between a server and a web server.
 - How browsers communicate with web servers to display web pages.
@@ -18,7 +18,7 @@
 ### Learning outcome
 Practised basic website development and hosting while learning how web servers handle requests and record access activity.
 
-## Day 6 — 7 July 2026
+## Day 6 
 ### Topics covered
 - Definition, evolution and importance of cloud computing.
 - Basic cloud architecture.
@@ -36,7 +36,7 @@ Practised basic website development and hosting while learning how web servers h
 ### Learning outcome
 Developed a broader understanding of cloud architecture, AWS, web services, SOA and the main cloud service models.
 
-## Day 7 — 8 July 2026
+## Day 7 
 ### Topics covered
 - Shared-responsibility concepts across IaaS, PaaS and SaaS.
 - Infrastructure layers and the responsibilities of the cloud provider and customer.
@@ -51,7 +51,7 @@ Developed a broader understanding of cloud architecture, AWS, web services, SOA 
 ### Learning outcome
 Understood the basic structure of AWS global infrastructure, the factors that influence cloud costs and the importance of availability and recovery planning.
 
-## Day 8 — 9 July 2026
+## Day 8 
 ### Practical work
 - Created and configured an AWS account.
 - Explored Amazon EC2 and its use for launching virtual servers.
@@ -68,7 +68,7 @@ Understood the basic structure of AWS global infrastructure, the factors that in
 ### Learning outcome
 Completed a basic cloud-server deployment and gained hands-on experience connecting to, configuring and hosting a webpage on an AWS EC2 instance.
 
-## Day 9 — 10 July 2026
+## Day 9 
 ### Topics covered
 - Introduction to AWS Identity and Access Management (IAM) and its role as a global AWS service.
 - Creation of IAM users and configuration of login passwords.
