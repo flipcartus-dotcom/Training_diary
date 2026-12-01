@@ -2,7 +2,7 @@
 **Period:** 20 July 2026 – 24 July 2026  
 **Focus:** AWS adoption framework, AWS Academy and CI/CD automation
 
-## Day 15 — 20 July 2026
+## Day 15 
 ### Topics covered and practical work
 - Created an Amazon EC2 instance on AWS.
 - Introduction to the AWS Cloud Adoption Framework (CAF).
@@ -11,7 +11,7 @@
 ### Learning outcome
 Revisited EC2 instance creation and developed an introductory understanding of the AWS Cloud Adoption Framework.
 
-## Day 16 — 21 July 2026
+## Day 16
 ### Topics covered
 - Studied modules from the AWS Academy course.
 - Continued building familiarity with AWS concepts and cloud-service learning material.
@@ -19,7 +19,7 @@ Revisited EC2 instance creation and developed an introductory understanding of t
 ### Learning outcome
 Further developed foundational knowledge through structured AWS Academy learning.
 
-## Day 17 — 22 July 2026
+## Day 17 
 ### Topics covered
 - Introduction to CI/CD: Continuous Integration and Continuous Delivery/Deployment.
 - Main stages of a CI/CD pipeline: Development, Build, Testing and Deployment/Release.
@@ -31,7 +31,7 @@ Further developed foundational knowledge through structured AWS Academy learning
 ### Learning outcome
 Understood the purpose of CI/CD pipelines, common deployment strategies and the principles that support DevOps practices.
 
-## Day 18 — 23 July 2026
+## Day 18 
 ### Topics covered and practical work
 - Introduction to Jenkins and its role in automating CI/CD workflows.
 - Relationship between GitHub and Jenkins: GitHub stores source code, while Jenkins can monitor a repository and automate build and deployment tasks.
@@ -43,7 +43,7 @@ Understood the purpose of CI/CD pipelines, common deployment strategies and the 
 ### Learning outcome
 Gained initial hands-on experience with Jenkins jobs and pipelines and understood how automation can connect source-code repositories with build and deployment workflows.
 
-## Day 19 — 24 July 2026
+## Day 19 
 
 -Revision of cloud computing, AWS, EC2, IAM and S3.
 -Recap of Linux and web-server administration.
